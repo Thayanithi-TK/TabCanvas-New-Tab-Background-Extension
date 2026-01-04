@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="popup.css">
+</head>
+
+<body>
+  <h2>New Tab Settings</h2>
+
+  <div class="section">
+    <span class="section-title">Choose Background</span>
+    <div class="grid">
+      <div class="sample-item" data-src="images/sample1.png">
+        <img src="images/sample1.png" alt="Sample 1">
+      </div>
+      <div class="sample-item" data-src="images/sample2.png">
+        <img src="images/sample2.png" alt="Sample 2">
+      </div>
+      <div class="sample-item" data-src="images/sample3.png">
+        <img src="images/sample3.png" alt="Sample 3">
+      </div>
+      <div class="sample-item" data-src="images/sample4.svg">
+        <img src="images/sample4.svg" alt="Sample 4">
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <span class="section-title">Or Upload Your Own</span>
+    <div class="file-upload-wrapper">
+      <label for="imageUpload" class="custom-file-upload">Browse...</label>
+      <input type="file" id="imageUpload" accept="image/*">
+      <span id="fileName">No file selected</span>
+    </div>
+  </div>
+
+  <div class="section">
+    <span class="section-title">Adjustments</span>
+    <div class="controls-grid">
+      <div class="control-row">
+        <label>Opacity</label>
+        <input type="range" id="opacityRange" min="0" max="1" step="0.1" value="1">
+      </div>
+      <div class="control-row">
+        <label>Blur</label>
+        <input type="range" id="blurRange" min="0" max="20" step="1" value="0">
+      </div>
+      <div class="control-row">
+        <div style="width: 48%;">
+          <label>Size</label>
+          <select id="bgSize">
+            <option value="cover">Cover</option>
+            <option value="contain">Contain</option>
+            <option value="auto">Auto</option>
+          </select>
+        </div>
+        <div style="width: 48%;">
+          <label>Pos</label>
+          <select id="bgPos">
+            <option value="center">Center</option>
+            <option value="top">Top</option>
+            <option value="bottom">Bottom</option>
+          </select>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="btn-group">
+    <button id="resetBtn" class="reset-btn">Reset</button>
+  </div>
+  <div id="status" class="status"></div>
+
+  <script src="popup.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>New Tab</title>
+    <link rel="stylesheet" href="newtab.css">
+</head>
+
+<body>
+    <div id="background-layer"></div>
+
+    <div class="center-content">
+        <div class="search-container">
+            <form action="https://www.google.com/search" method="get">
+                <input type="text" name="q" placeholder="Search Google or type a URL" autocomplete="off" autofocus>
+            </form>
+        </div>
+
+        <div id="shortcuts-container" class="shortcuts-grid">
+            <!-- Shortcuts injected by JS -->
+        </div>
+    </div>
+
+    <script src="newtab.js"></script>
+</body>
+
+</html>
